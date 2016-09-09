@@ -12,10 +12,10 @@ Metodos de la Clase
 
 **Metodo descuentoPension:** Descuento 12% del Sueldo Devengando
 
-**Metodo Descuento de Nomina:** Descuento del Nomina no debe Ser mayor a 30% del Sueldo
+**Metodo Descuento de Nomina: **Descuento del Nomina no debe Ser mayor a 30% del Sueldo
 
-**Metodo TotalAPagarNomina : **Calcula el total a pagar del Empleado
+**Metodo TotalAPagarNomina :** Calcula el total a pagar del Empleado
 
-**Metodo MostrarDatos: **Imprime los datos del Empleado
+**Metodo MostrarDatos:**  Imprime los datos del Empleado
 
 
