@@ -16,6 +16,6 @@ Metodos de la Clase
 
 **Metodo TotalAPagarNomina : **Calcula el total a pagar del Empleado
 
-**Metodo MostrarDatos:** Imprime los datos del Empleado
+**Metodo MostrarDatos: **Imprime los datos del Empleado
 
 
