@@ -35,7 +35,8 @@ cargo: Cargo del Empleado
 
 
 
-Diagrama de Clases
+**DIAGRAMA DE CLASES - CLASE NOMINA**
+
 
 ![diagramaclase](https://github.com/carcaceres/EjercicioNomina/blob/master/imagen/uml-clase.png)
 
