@@ -17,7 +17,7 @@
 
 **sueldo:** Sueldo del Empleado para Realizar los Calculos
 
-**cargo: **Cargo del Empleado
+**cargo:** Cargo del Empleado
 
 
 
