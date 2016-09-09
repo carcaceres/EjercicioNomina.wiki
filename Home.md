@@ -1,8 +1,23 @@
-Diagrama de Clases
 
-![diagramaclase](https://github.com/carcaceres/EjercicioNomina/blob/master/imagen/uml-clase.png)
+**ATRIBUTOS DE LA CLASE**
 
-Atributos de la Clase
+**CodEmp:** Codigo Empleado de Tipo String
+
+**Cedula:** Cedula Empleado de Tipo String
+
+**PrimNom:** Primer Nombre de Tipo String
+
+**SegNom:** Segundo Nombre de Tipo String
+
+**PrimApel:** Primer Apellido de Tipo String
+
+**SegApel:** Segundo Apellido de Tipo String
+
+**DescuentoNomina:** Descuento de Nomina empleado Tipo double
+
+sueldo: Sueldo del Empleado para Realizar los Calculos
+
+cargo: Cargo del Empleado
 
 
 
@@ -17,5 +32,12 @@ Atributos de la Clase
 **Metodo TotalAPagarNomina :** Calcula el total a pagar del Empleado
 
 **Metodo MostrarDatos:**  Imprime los datos del Empleado
+
+
+
+Diagrama de Clases
+
+![diagramaclase](https://github.com/carcaceres/EjercicioNomina/blob/master/imagen/uml-clase.png)
+
 
 
