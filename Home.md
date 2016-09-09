@@ -1,5 +1,5 @@
 
-**ATRIBUTOS DE LA CLASE**
+* **ATRIBUTOS DE LA CLASE**
 
 **CodEmp:** Codigo Empleado de Tipo String
 
@@ -21,7 +21,7 @@ cargo: Cargo del Empleado
 
 
 
-**METODOS DE LA CLASE NOMINA**
+* **METODOS DE LA CLASE NOMINA**
 
 **Metodo descuentoSalud:** Descuento 8.5% del Sueldo Devengado
 
