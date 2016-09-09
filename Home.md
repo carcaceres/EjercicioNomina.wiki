@@ -15,9 +15,9 @@
 
 **DescuentoNomina:** Descuento de Nomina empleado Tipo double
 
-sueldo: Sueldo del Empleado para Realizar los Calculos
+**sueldo:** Sueldo del Empleado para Realizar los Calculos
 
-cargo: Cargo del Empleado
+**cargo: **Cargo del Empleado
 
 
 
